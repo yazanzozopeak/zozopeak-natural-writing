@@ -24,6 +24,8 @@ class AuditTests(unittest.TestCase):
         self.changed("Run `npm run build`.", "Run `npm run dev`.")
     def test_fenced_code(self):
         self.changed("\n```py\nx = 1\n```\n", "\n```py\nx = 2\n```\n")
+    def test_indented_fence(self):
+        self.changed("  ```py\nx = a\n  ```\n", "  ```py\nx = b\n  ```\n")
     def test_emails(self):
         self.changed("mail example@example.com", "mail other@example.com")
     def test_number_order(self):

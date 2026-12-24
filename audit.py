@@ -8,7 +8,7 @@ import sys
 # Capture code first; URLs include query/fragment; normalize only common
 # sentence-ending punctuation outside code, not URL encoding or case.
 PATTERNS = [
-    ("fenced_code", re.compile(r"(?ms)^s*\x60{3,}[^\n]*\n.*?^\s*\x60{3,}[^\n]*$")),
+    ("fenced_code", re.compile(r"(?ms)^\s*\x60{3,}[^\n]*\n.*?^\s*\x60{3,}[^\n]*$")),
     ("inline_code", re.compile(r"`[^`\n]+`")),
     ("url", re.compile(r"https?://[^\s<>\[\]\"']+")),
     ("email", re.compile(r"(?<![\w.])[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}(?!\w)")),

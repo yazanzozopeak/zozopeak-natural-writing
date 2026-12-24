@@ -19,7 +19,7 @@ Document exact input and output for independent model evaluation. Detector obser
 
 ## Language gate acceptance
 
-Unknown language -> one language choice; Arabic without register -> one register choice; explicit Syrian/MSA or English -> write without redundant question when topic is known. 12 deterministic gate fixtures, 15 lexical audit fixtures. The helper tests are not claims about spontaneous LLM adherence.
+Unknown language -> one language choice; Arabic without register -> one register choice; explicit Syrian/MSA or English -> write without redundant question when topic is known. 12 deterministic gate fixtures, 16 lexical audit fixtures. The helper tests are not claims about spontaneous LLM adherence.
 
 ## Social drafting acceptance
 
